@@ -1,12 +1,3 @@
-Welcome to the Qubic wiki! On this page you can find more details about our object-relational mapping tool.
+Welcome to the Qubic wiki!
 
-# Supported databases
-
-## MySql
-
-### Supported types
-1. int
-2. double
-3. QString
-4. QDate
-5. QDateTime
+If you have any questions concerning Qubic, please [contact with me](marmac91@gmail.com).
