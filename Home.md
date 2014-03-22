@@ -2,4 +2,4 @@ Welcome to the Qubic wiki. Sorry, but you won't find any useful informations her
 
 If you have any questions concerning Qubic, please [contact with me](marmac91@gmail.com).
 
-Tool to generate C++ headers and sources from database can be found [here](https://github.com/Krycho/Qubic). It works great with this tool.
+Tool to generate C++ headers and sources from database can be found [here](https://github.com/Krycho/Qubic). Both tools works great together.
