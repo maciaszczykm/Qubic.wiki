@@ -1,4 +1,4 @@
-![Qubic](http://i.imgur.com/k9hhpc3.png)
+![Qubic](http://i.imgur.com/rkC6lFE.png)
 
 Welcome to the Qubic wiki. Sorry, but you won't find any useful informations here. 
 
